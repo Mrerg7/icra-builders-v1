@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
-import InquiryModal from '../../components/InquiryModal.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 
 const title = 'ICRA Compliance Checklist for Healthcare Construction | icra.builders';
@@ -139,16 +138,15 @@ const phases = [
           <h3 class="font-semibold text-lg text-slate-900 mb-2">Make ICRA your brand</h3>
           <p class="text-slate-700 text-[15px] leading-relaxed mb-4">
             Firms that run ICRA this cleanly differentiate on every bid. <strong>icra.builders</strong> — the domain
-            that says so before you open your mouth. Available for acquisition; price on request.
+            that says so before you open your mouth. The domain is for sale — serious offers considered.
           </p>
           <div class="flex flex-wrap gap-3">
-            <button
-              type="button"
-              onclick="showInquiryModal()"
+            <a
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20icra.builders"
               class="inline-flex items-center justify-center px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded-3xl text-sm transition-colors"
             >
               Inquire about the domain
-            </button>
+            </a>
             <a
               href="/#acquire"
               class="inline-flex items-center justify-center px-6 py-3 border border-teal-300 text-teal-800 font-semibold rounded-3xl text-sm hover:bg-teal-100 transition-colors"
@@ -180,5 +178,4 @@ const phases = [
   </main>
 
   <Footer />
-  <InquiryModal />
 </BaseLayout>

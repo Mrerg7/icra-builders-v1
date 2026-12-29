@@ -2,13 +2,12 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
-import InquiryModal from '../../components/InquiryModal.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { ACQUISITION_EMAIL } from '../../lib/constants';
 
 const title = 'Privacy Policy | icra.builders';
 const description =
-  'Privacy policy for icra.builders — what information the inquiry form collects, how it is used, and how to contact us about your data.';
+  'Privacy policy for icra.builders — what information email inquiries include, how it is used, and how to contact us about your data.';
 const breadcrumbs = [{ name: 'Privacy', url: '/privacy/' }];
 const pageName = 'Privacy Policy';
 ---
@@ -28,9 +27,8 @@ const pageName = 'Privacy Policy';
         <section>
           <h2 class="text-xl font-semibold text-slate-900 mb-2">What we collect</h2>
           <p>
-            If you submit the confidential inquiry form, we collect the information you enter: name, company
-            (optional), email address, phone number (optional), and your message. The form also includes a hidden
-            honeypot field used solely to detect spam submissions.
+            If you email a confidential inquiry, we receive the information you choose to include, such as your name, company,
+            email address, phone number, and your message.
           </p>
         </section>
 
@@ -81,5 +79,4 @@ const pageName = 'Privacy Policy';
   </main>
 
   <Footer />
-  <InquiryModal />
 </BaseLayout>

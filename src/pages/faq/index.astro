@@ -2,12 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
-import InquiryModal from '../../components/InquiryModal.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 
 const title = 'FAQ — ICRA Questions & Acquiring icra.builders | icra.builders';
 const description =
-  'Answers to common ICRA (Infection Control Risk Assessment) questions and details on acquiring the premium domain icra.builders — process, escrow, transfer, and price on request.';
+  'Answers to common ICRA (Infection Control Risk Assessment) questions and details on acquiring the premium domain icra.builders — process, escrow, and transfer.';
 const breadcrumbs = [{ name: 'FAQ', url: '/faq/' }];
 const pageName = 'FAQ — ICRA Questions & Acquiring icra.builders';
 
@@ -43,14 +42,14 @@ const faqs = [
       'Yes. icra.builders is exclusively available for acquisition. It is a premium .builders domain positioned as the category-defining brand for Infection Control Risk Assessment in healthcare construction — suitable for specialized contractors, training and certification platforms, compliance technology, or strategic brand investment.',
   },
   {
-    question: 'How do I make an offer or request the price?',
+    question: 'How do I make an offer?',
     answer:
-      'Price is on request. Submit a confidential inquiry through the form on this site, or email sales@desertrich.com directly. Include your intended use, timeline, and any offer level so the acquisition team can respond quickly and privately.',
+      'icra.builders is for sale and serious offers are considered. Email your confidential inquiry to sales@desertrich.com. Include your intended use, timeline, and any offer level so the acquisition team can respond quickly and privately.',
   },
   {
     question: 'How are domain transfers handled?',
     answer:
-      'Transactions are secured via Escrow.com. Funds are held in escrow while the domain is transferred with a clean title. Once the buyer confirms receipt, escrow releases payment to the seller — standard practice for premium domain acquisitions.',
+      'Transactions are secured through an escrow provider chosen by buyer and seller. Funds are held in escrow while the domain is transferred with a clean title. Once the buyer confirms receipt, escrow releases payment to the seller — standard practice for premium domain acquisitions.',
   },
   {
     question: 'How fast can the domain be transferred?',
@@ -135,19 +134,18 @@ const faqs = [
         <div class="my-4 p-6 bg-teal-50 border border-teal-100 rounded-3xl">
           <h2 class="font-semibold text-lg text-slate-900 mb-2">Still have a question?</h2>
           <p class="text-slate-700 text-[15px] leading-relaxed mb-4">
-            Confidential inquiries welcome. Price on request — professional escrow via Escrow.com, clean title, ready
+            icra.builders is for sale — serious offers considered. Confidential inquiries welcome. Professional escrow, clean title, ready
             for immediate transfer.
           </p>
           <div class="flex flex-wrap gap-3">
-            <button
-              type="button"
-              onclick="showInquiryModal()"
+            <a
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20icra.builders"
               class="inline-flex items-center justify-center px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white font-semibold rounded-3xl text-sm transition-colors"
             >
               Submit an inquiry
-            </button>
+            </a>
             <a
-              href="mailto:sales@desertrich.com"
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20icra.builders"
               class="inline-flex items-center justify-center px-6 py-3 border border-teal-300 text-teal-800 font-semibold rounded-3xl text-sm hover:bg-teal-100 transition-colors"
             >
               sales@desertrich.com
@@ -159,5 +157,4 @@ const faqs = [
   </main>
 
   <Footer />
-  <InquiryModal />
 </BaseLayout>

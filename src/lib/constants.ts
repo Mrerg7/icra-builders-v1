@@ -12,10 +12,10 @@ export const CF_WEB_ANALYTICS_TOKEN = '';
 
 /** Cloudflare Images CDN — hero / OG */
 export const HERO_IMAGE_URL =
-  'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/19c09c31-eeaf-4862-097b-1bb1b68e6e00/public';
+  'https://icra.builders/og.png';
 
 export const DISCLAIMER =
-  'This website is for demonstration and informational purposes only. It does not constitute an offer of services, a commitment to deploy, or a guarantee of outcomes. All statistics, projections, and references to specific technologies are based on publicly available information as of the date shown and are subject to change.';
+  'This website is an illustrative concept preview for the sale of the domain name icra.builders. It is not an operating business and does not constitute an offer of services, a commitment to deploy, or a guarantee of outcomes. The sale is for the domain name only; transfer is handled through an escrow provider chosen by buyer and seller. All statistics, projections, and references to specific technologies are based on publicly available information as of the date shown and are subject to change.';
 
 export interface NavLink {
   href: string;
@@ -33,7 +33,7 @@ export function acquisitionMailto(subject?: string, body?: string): string {
   const params = new URLSearchParams();
   params.set(
     'subject',
-    subject ?? 'Domain acquisition inquiry: icra.builders',
+    subject ?? 'Offer: icra.builders',
   );
   if (body) params.set('body', body);
   return `mailto:${ACQUISITION_EMAIL}?${params.toString()}`;
