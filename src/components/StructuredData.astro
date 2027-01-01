@@ -20,18 +20,20 @@ interface Props {
   breadcrumbs?: BreadcrumbItem[];
   faq?: FaqItem[];
   pageName?: string;
+  pageDescription?: string;
 }
 
-const { breadcrumbs = [], faq = [], pageName } = Astro.props;
+const { breadcrumbs = [], faq = [], pageName, pageDescription } = Astro.props;
 
-const description =
+const siteDescription =
   'icra.builders — The definitive, brandable domain for specialized healthcare construction, ICRA-compliant renovations, and infection control expertise in occupied medical facilities.';
+const description = siteDescription;
 
 const webPage = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: pageName ?? `${SITE_NAME} — Premium Domain for ICRA-Focused Healthcare Construction`,
-  description,
+  description: pageDescription ?? siteDescription,
   url: Astro.url.href,
   inLanguage: 'en-US',
   primaryImageOfPage: {

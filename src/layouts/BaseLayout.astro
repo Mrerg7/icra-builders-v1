@@ -17,6 +17,7 @@ interface Props {
   breadcrumbs?: BreadcrumbItem[];
   faq?: FaqItem[];
   pageName?: string;
+  pageDescription?: string;
 }
 
 const {
@@ -26,6 +27,7 @@ const {
   breadcrumbs = [],
   faq = [],
   pageName,
+  pageDescription,
 } = Astro.props;
 
 const pathname = Astro.url.pathname.endsWith('/')
@@ -91,7 +93,7 @@ const beaconConfig = JSON.stringify({ token: CF_WEB_ANALYTICS_TOKEN });
       rel="stylesheet"
     />
 
-    <StructuredData breadcrumbs={breadcrumbs} faq={faq} pageName={pageName} />
+    <StructuredData breadcrumbs={breadcrumbs} faq={faq} pageName={pageName} pageDescription={pageDescription} />
 
     {
       CF_WEB_ANALYTICS_TOKEN && (

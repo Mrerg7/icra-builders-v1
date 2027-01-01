@@ -4,14 +4,14 @@ import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 
-const title = 'What Is ICRA? Infection Control Risk Assessment Explained | icra.builders';
+const title = 'What Is ICRA? Infection Control Risk Assessment Explained';
 const description =
-  'What is ICRA? A clear guide to Infection Control Risk Assessment for healthcare construction — purpose, process, who owns it, and why hospitals require it during renovations.';
+  'What is ICRA? A guide to Infection Control Risk Assessment for healthcare construction: purpose, process, who owns it, and why hospitals require it.';
 const breadcrumbs = [{ name: 'What is ICRA?', url: '/what-is-icra/' }];
 const pageName = 'What Is ICRA? Infection Control Risk Assessment Explained';
 ---
 
-<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} pageName={pageName}>
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} pageName={pageName} pageDescription={description}>
   <Nav />
   <Breadcrumbs items={breadcrumbs} />
 
